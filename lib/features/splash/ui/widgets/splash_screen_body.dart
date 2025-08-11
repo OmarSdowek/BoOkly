@@ -60,7 +60,8 @@ class _SplashScreenBodyState extends State<SplashScreenBody> with TickerProvider
         children: [
           SlideTransition(
               position: imageAnimation,
-              child: Text("BOOKLY" , style: AppStyle().white30regular.copyWith(color: Color(0xff281175), fontSize: 45.sp)),),
+              child: Text("BoOKLY" , style: AppStyle().white30regular.copyWith(color: Color(
+                  0xffd5a70d), fontSize: 45.sp , fontWeight: FontWeight.bold)),),
           SizedBox(height: 8.h,),
           SlideTransition(
               position: textAnimation,
