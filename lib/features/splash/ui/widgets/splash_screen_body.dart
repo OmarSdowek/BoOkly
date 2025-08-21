@@ -33,6 +33,7 @@ class _SplashScreenBodyState extends State<SplashScreenBody> with TickerProvider
       Duration(seconds: 7),
           () {
         return context.pushReplacementName(NameRoutes.Home);
+
       },
     );
   }
@@ -67,7 +68,7 @@ class _SplashScreenBodyState extends State<SplashScreenBody> with TickerProvider
               position: textAnimation,
               child: Text(
                 "Read Your Books",
-                style: AppStyle().white14regular.copyWith(fontSize: 25.sp, color: Colors.white),
+                style: AppStyle().white14regular.copyWith(fontSize: 25.sp, color: Colors.white,),
               ))
         ],
       ),
